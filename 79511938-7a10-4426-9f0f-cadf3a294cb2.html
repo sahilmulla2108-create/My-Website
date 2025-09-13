@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinAI - AI-Powered Virtual CFO for Small Businesses</title>
+    <meta name="description" content="AI-powered financial management for SMEs. Get CFO-level insights at a fraction of the cost with our virtual CFO service.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563eb",
+                        secondary: "#1e40af",
+                        accent: "#10b981",
+                        dark: "#1f2937",
+                        light: "#f9fafb"
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-light text-dark">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="bg-primary w-10 h-10 rounded-lg flex items-center justify-center mr-3">
+                    <i class="fas fa-brain text-white text-xl"></i>
+                </div>
+                <h1 class="text-2xl font-bold text-primary">Fin<span class="text-accent">AI</span></h1>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#features" class="font-medium hover:text-primary transition">Features</a>
+                <a href="#how-it-works" class="font-medium hover:text-primary transition">How It Works</a>
+                <a href="#pricing" class="font-medium hover:text-primary transition">Pricing</a>
+                <a href="#testimonials" class="font-medium hover:text-primary transition">Testimonials</a>
+            </nav>
+            
+            <button class="bg-primary text-white px-6 py-2 rounded-lg font-medium hover:bg-secondary transition transform hover:-translate-y-0.5">
+                Get Started
+            </button>
+            
+            <button class="md:hidden text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 md:py-24 bg-gradient-to-r from-primary to-secondary text-white">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">AI-Powered Financial Leadership for Your Business</h2>
+                <p class="text-xl mb-8 opacity-90">Get CFO-level insights and strategic financial guidance at a fraction of the cost with our AI Virtual CFO service.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <button class="bg-accent text-white px-8 py-3 rounded-lg font-bold text-lg hover:bg-opacity-90 transition shadow-lg">
+                        Start Free Trial
+                    </button>
+                    <button class="bg-white bg-opacity-20 px-8 py-3 rounded-lg font-bold text-lg hover:bg-opacity-30 transition">
+                        Book a Demo
+                    </button>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <div class="bg-white bg-opacity-10 rounded-2xl p-6 backdrop-blur-sm border border-white border-opacity-20">
+                        <div class="flex justify-between mb-6">
+                            <div>
+                                <h3 class="font-bold text-lg">Financial Dashboard</h3>
+                                <p class="text-sm opacity-75">Real-time insights</p>
+                            </div>
+                            <div class="flex space-x-2">
+                                <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+                                <div class="w-3 h-3 bg-yellow-400 rounded-full"></div>
+                                <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-4 mb-6">
+                            <div class="bg-white bg-opacity-10 p-4 rounded-lg">
+                                <p class="text-sm opacity-75">Cash Flow</p>
+                                <p class="text-xl font-bold">+12.5%</p>
+                            </div>
+                            <div class="bg-white bg-opacity-10 p-4 rounded-lg">
+                                <p class="text-sm opacity-75">Expenses</p>
+                                <p class="text-xl font-bold">-8.2%</p>
+                            </div>
+                            <div class="bg-white bg-opacity-10 p-4 rounded-lg">
+                                <p class="text-sm opacity-75">ROI</p>
+                                <p class="text-xl font-bold">24.7%</p>
+                            </div>
+                        </div>
+                        <div class="h-40 bg-gradient-to-r from-cyan-500 to-blue-500 rounded-lg mb-4"></div>
+                        <div class="flex justify-between">
+                            <div>
+                                <p class="text-sm opacity-75">AI Recommendations</p>
+                                <p class="font-medium">3 new opportunities</p>
+                            </div>
+                            <button class="text-accent font-bold">View Report →</button>
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 bg-accent text-white px-4 py-2 rounded-lg shadow-lg">
+                        Powered by AI
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Your AI Financial Partner</h2>
+                <p class="text-lg text-gray-600">Transform your financial operations with our AI-powered virtual CFO service designed specifically for SMEs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-light p-8 rounded-2xl hover:shadow-lg transition">
+                    <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Financial Forecasting</h3>
+                    <p class="text-gray-600 mb-4">AI-powered predictive analytics for accurate cash flow projections and financial planning.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>12-month cash flow projections</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Scenario modeling</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Risk assessment</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-light p-8 rounded-2xl hover:shadow-lg transition">
+                    <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-file-invoice-dollar text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Expense Optimization</h3>
+                    <p class="text-gray-600 mb-4">Identify cost-saving opportunities and eliminate wasteful spending with AI analysis.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Vendor spend analysis</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Subscription management</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Tax optimization</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-light p-8 rounded-2xl hover:shadow-lg transition">
+                    <div class="w-16 h-16 bg-primary bg-opacity-10 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-lightbulb text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Strategic Insights</h3>
+                    <p class="text-gray-600 mb-4">Actionable recommendations to drive growth and improve financial health.</p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Investment opportunities</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>Funding strategy</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-accent mr-2"></i>
+                            <span>KPIs tracking</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-16 bg-gradient-to-br from-light to-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">How FinAI Works</h2>
+                <p class="text-lg text-gray-600">Simple integration, powerful results - get started in just 3 steps</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="md:w-1/2 mb-12 md:mb-0">
+                    <img 
+                        src="https://picsum.photos/600/400?random=1" 
+                        alt="FinAI dashboard on multiple devices" 
+                        class="rounded-2xl shadow-xl"
+                        loading="lazy"
+                    >
+                </div>
+                
+                <div class="md:w-1/2 md:pl-12">
+                    <div class="flex mb-8">
+                        <div class="flex-shrink-0 mr-6">
+                            <div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center text-xl font-bold">1</div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Connect Your Financial Data</h3>
+                            <p class="text-gray-600">Securely connect your accounting software, bank accounts, and payment processors. Our AI analyzes your financial ecosystem in minutes.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex mb-8">
+                        <div class="flex-shrink-0 mr-6">
+                            <div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center text-xl font-bold">2</div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Receive AI Analysis</h3>
+                            <p class="text-gray-600">Our AI processes your financial data to identify patterns, opportunities, and risks. Get your first insights within 24 hours.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex">
+                        <div class="flex-shrink-0 mr-6">
+                            <div class="w-14 h-14 rounded-full bg-primary text-white flex items-center justify-center text-xl font-bold">3</div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Implement & Grow</h3>
+                            <p class="text-gray-600">Work with our financial experts to implement AI recommendations and track results through your personalized dashboard.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-lg text-gray-600">Choose the plan that fits your business needs</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Starter Plan -->
+                <div class="bg-light rounded-2xl p-8 border border-gray-200">
+                    <h3 class="text-2xl font-bold mb-4">Starter</h3>
+                    <p class="text-gray-600 mb-6">Perfect for small businesses getting started with financial management</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">$299</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Basic financial dashboard</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Monthly cash flow analysis</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Expense tracking</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Quarterly financial review</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-gray-300 text-gray-700 py-3 rounded-lg font-medium">Get Started</button>
+                </div>
+                
+                <!-- Professional Plan -->
+                <div class="bg-white rounded-2xl p-8 border-2 border-primary shadow-lg relative">
+                    <div class="absolute top-0 right-0 bg-primary text-white px-4 py-1 rounded-bl-lg rounded-tr-2xl">
+                        Most Popular
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Professional</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive financial management for growing businesses</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">$799</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Advanced financial dashboard</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Weekly cash flow analysis</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>AI-driven expense optimization</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Monthly financial strategy sessions</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Investment analysis</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-primary text-white py-3 rounded-lg font-medium hover:bg-secondary transition">Get Started</button>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="bg-light rounded-2xl p-8 border border-gray-200">
+                    <h3 class="text-2xl font-bold mb-4">Enterprise</h3>
+                    <p class="text-gray-600 mb-6">Custom financial leadership for established businesses</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">$1,499</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>All Professional features</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Dedicated financial strategist</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Daily financial monitoring</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>Custom reporting</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check text-accent mr-2"></i>
+                            <span>M&A advisory</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-gray-300 text-gray-700 py-3 rounded-lg font-medium">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 bg-gradient-to-r from-primary to-secondary text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Trusted by SMEs Worldwide</h2>
+                <p class="text-lg opacity-90">Hear from businesses that transformed their finances with FinAI</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white bg-opacity-10 p-8 rounded-2xl backdrop-blur-sm">
+                    <div class="flex items-center mb-6">
+                        <img 
+                            src="https://picsum.photos/80?random=2" 
+                            alt="Sarah Johnson" 
+                            class="w-16 h-16 rounded-full mr-4"
+                            loading="lazy"
+                        >
+                        <div>
+                            <h4 class="font-bold text-lg">Sarah Johnson</h4>
+                            <p class="opacity-75">CEO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                    <p class="mb-6 italic">"FinAI identified $45,000 in annual savings we never would have found. Their cash flow forecasting helped us secure a critical business loan."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white bg-opacity-10 p-8 rounded-2xl backdrop-blur-sm">
+                    <div class="flex items-center mb-6">
+                        <img 
+                            src="https://picsum.photos/80?random=3" 
+                            alt="Michael Chen" 
+                            class="w-16 h-16 rounded-full mr-4"
+                            loading="lazy"
+                        >
+                        <div>
+                            <h4 class="font-bold text-lg">Michael Chen</h4>
+                            <p class="opacity-75">Founder, UrbanEats</p>
+                        </div>
+                    </div>
+                    <p class="mb-6 italic">"The AI recommendations helped us optimize our inventory and reduce waste by 22%. We've seen a 15% increase in profit margins in just 6 months."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white bg-opacity-10 p-8 rounded-2xl backdrop-blur-sm">
+                    <div class="flex items-center mb-6">
+                        <img 
+                            src="https://picsum.photos/80?random=4" 
+                            alt="Elena Rodriguez" 
+                            class="w-16 h-16 rounded-full mr-4"
+                            loading="lazy"
+                        >
+                        <div>
+                            <h4 class="font-bold text-lg">Elena Rodriguez</h4>
+                            <p class="opacity-75">COO, GreenScape Solutions</p>
+                        </div>
+                    </div>
+                    <p class="mb-6 italic">"As a growing company, we couldn't afford a full-time CFO. FinAI gives us strategic financial guidance at a fraction of the cost. It's been game-changing."</p>
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-gradient-to-r from-primary to-secondary rounded-3xl p-12 text-center text-white">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Transform Your Financial Future?</h2>
+                <p class="text-xl opacity-90 mb-8">Join hundreds of SMEs using FinAI to make smarter financial decisions</p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <button class="bg-white text-primary px-8 py-4 rounded-lg font-bold text-lg hover:bg-opacity-90 transition">
+                        Start Your Free Trial
+                    </button>
+                    <button class="bg-transparent border-2 border-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:bg-opacity-10 transition">
+                        Schedule a Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="bg-primary w-10 h-10 rounded-lg flex items-center justify-center mr-3">
+                            <i class="fas fa-brain text-white text-xl"></i>
+                        </div>
+                        <h2 class="text-2xl font-bold">Fin<span class="text-accent">AI</span></h2>
+                    </div>
+                    <p class="text-gray-400 mb-6">AI-powered financial leadership for small and medium enterprises.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Solutions</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Financial Forecasting</a></li>
+                        <li><a href="#" class="hover:text-white">Cash Flow Management</a></li>
+                        <li><a href="#" class="hover:text-white">Expense Optimization</a></li>
+                        <li><a href="#" class="hover:text-white">Investment Analysis</a></li>
+                        <li><a href="#" class="hover:text-white">Funding Strategy</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Resources</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Blog</a></li>
+                        <li><a href="#" class="hover:text-white">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-white">Webinars</a></li>
+                        <li><a href="#" class="hover:text-white">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white">API Documentation</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Contact</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                            <span>123 Financial District, San Francisco, CA</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3"></i>
+                            <span>+1 (800) 555-1234</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>hello@finai.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500">
+                <p>&copy; 2023 FinAI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('button.md\\:hidden');
+        const navMenu = document.querySelector('nav.hidden.md\\:flex');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            navMenu.classList.toggle('hidden');
+            navMenu.classList.toggle('flex');
+            navMenu.classList.toggle('absolute');
+            navMenu.classList.toggle('top-16');
+            navMenu.classList.toggle('left-0');
+            navMenu.classList.toggle('right-0');
+            navMenu.classList.toggle('bg-white');
+            navMenu.classList.toggle('p-8');
+            navMenu.classList.toggle('flex-col');
+            navMenu.classList.toggle('space-y-6');
+            navMenu.classList.toggle('shadow-lg');
+        });
+    </script>
+</body>
+</html>
